@@ -13,6 +13,7 @@ Soroban smart contracts and developer tooling for the Stellar ecosystem.
 - [TTL Keeper Operations Runbook](ops/ttl-keeper-runbook.md) — keeper entrypoints, alert thresholds, scheduling, and archival recovery
 - [Best Practices](best-practices/index.md)
 - [Contracts](contracts/index.md)
+- [Contract API Reference](contracts/api-reference/README.md) - generated entrypoints, arguments, returns, and errors for all six contracts
 - [Authorization Matrix](contracts/authorization-matrix.md)
 - [Tutorials](tutorials/getting-started.md)
 - [Mainnet Deployment Verification](mainnet-deployment-verification.md)
